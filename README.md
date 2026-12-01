@@ -10,8 +10,21 @@ Most of what I build is private, including my own AI agent team that runs my stu
 
 Need a website or an AI helper for your business? [Get in touch](mailto:hello@dawnforgestudio.com)!
 
-**Fun facts:**
+---
+
+## Tools & Tech
+
+- TypeScript, Node.js, Next.js, React, Tailwind
+- Claude (Anthropic API + Claude Code), MCP, multi-agent systems
+- Playwright, FFmpeg, Blender, Python
+- SQLite, Docker, Cloudflare
+
+---
+
+## A Bit About Me
 
 - Made a homelab from an ancient 2017 laptop
+- My Data Science units keep bullying me with their finals
 - FMAB is my favorite anime, ORV is my favorite novel
+- I also run an [Etsy](https://www.etsy.com/shop/DawnForgeStudio) selling random things
 - **Hobbies:** gym, anime, games, performing surgery on laptops
