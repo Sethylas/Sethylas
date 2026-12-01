@@ -12,7 +12,7 @@ Need a website or an AI helper for your business? [Get in touch](mailto:hello@da
 
 ---
 
-## Tools & Tech
+**Tools & Tech**
 
 - TypeScript, Node.js, Next.js, React, Tailwind
 - Claude (Anthropic API + Claude Code), MCP, multi-agent systems
@@ -21,7 +21,7 @@ Need a website or an AI helper for your business? [Get in touch](mailto:hello@da
 
 ---
 
-## A Bit About Me
+**A Bit About Me**
 
 - Made a homelab from an ancient 2017 laptop
 - My Data Science units keep bullying me with their finals
