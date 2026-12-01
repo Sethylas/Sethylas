@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hello 👋
 
-<!--
-**Sethylas/Sethylas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Seth, the builder behind **[DawnForge Studio](https://dawnforgestudio.com)**, and a Computer Science Major based in Malaysia.
 
-Here are some ideas to get you started:
+I build websites, apps and AI agents for small businesses, and anything else I can imagine.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main tech stack is TypeScript, Next.js, Node and Python.
+
+Most of what I build is private, including my own AI agent team that runs my studio day to day.
+
+Need a website or an AI helper for your business? [Get in touch](mailto:hello@dawnforgestudio.com)!
+
+**Fun facts:**
+
+- Made a homelab from an ancient 2017 laptop
+- FMAB is my favorite anime, ORV is my favorite novel
+- **Hobbies:** gym, anime, games, performing surgery on laptops
