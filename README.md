@@ -25,6 +25,6 @@ Need a website or an AI helper for your business? [Get in touch](mailto:hello@da
 
 - Made a homelab from an ancient 2017 laptop
 - My Data Science units keep bullying me with their finals
-- FMAB is my favorite anime, ORV is my favorite novel
+- FMAB, HxH & Clannad AS are my top 3 anime, ORV is my favorite novel
 - I also run an [Etsy](https://www.etsy.com/shop/DawnForgeStudio) shop selling random things
 - **Hobbies:** gym, anime, games, performing surgery on laptops
